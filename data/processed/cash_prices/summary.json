@@ -2014,6 +2014,35 @@
     "Lentils": 558.0,
     "Wheat": 256.76
    }
+  },
+  "2026-12-10": {
+   "bids": 1635,
+   "sites": 51,
+   "buyers": [
+    "ADM Group Australia Pty Ltd",
+    "Advantage Grain",
+    "Allied Pinnacle Pty Ltd",
+    "Australian Grain Export",
+    "Bunge Australia",
+    "Cargill Australia",
+    "DSL Pacific Pty Ltd",
+    "Flexi Grain (FXG Group Pty Ltd)",
+    "Inghams Enterprises",
+    "JK International",
+    "JK Milling Pty Ltd",
+    "Market Check",
+    "Robinson Grain",
+    "Saputo Dairy Australia",
+    "Sunpork Consolidated Pty Ltd"
+   ],
+   "epBids": 487,
+   "medianPerT": {
+    "Barley": 0.0,
+    "Canola": 701.0,
+    "Faba Beans": 366.04,
+    "Lentils": 559.0,
+    "Wheat": 0.0
+   }
   }
  }
 }
